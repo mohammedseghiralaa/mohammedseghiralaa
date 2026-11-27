@@ -113,3 +113,15 @@ A predictive modeling project using historical football match data and rolling f
 <p align="center">
   <i>Building intelligent solutions, one commit at a time.</i>
 </p>
+## 🐍 Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)"
+            srcset="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-snake.svg">
+    <img alt="GitHub contribution snake"
+         src="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-snake.svg">
+  </picture>
+</p>
