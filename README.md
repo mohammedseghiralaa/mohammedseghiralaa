@@ -1,124 +1,203 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Mohammedseghir%20Alaeddine&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Machine%20Learning%20Engineer&descAlignY=58&descSize=20" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=ChurnGuard&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Customer%20Churn%20Prediction%20%26%20MLOps%20Platform&descAlignY=60&descSize=20" width="100%" />
 
-<a href="https://alaa-portfolio-tau.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Alaeddine;AI+Student+%26+Software+Engineer;I+build+ML+models+and+full-stack+web+apps;From+notebooks+to+production+%E2%80%94+MLOps+curious;Open+to+internships+and+collaborations" alt="Typing SVG" />
+<a href="https://github.com/mohammedseghiralaa/churnguard-ai">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=720&lines=Predict+which+telecom+customers+will+leave;Tuned+for+high+recall%3A+78%25+of+churners+caught;CatBoost+%2B+FastAPI+%2B+Next.js+dashboard;From+raw+CSV+to+a+deployed+API" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<a href="https://alaa-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/alaa-eddine-mohammed-seghir-830075318"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:alaamohammedseghir@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=mohammedseghiralaa&label=Profile%20views&color=0e75b6&style=for-the-badge" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=for-the-badge&logo=catboost&logoColor=black)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5E28?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 **AI student** based in **Tlemcen, Algeria**
-- 🤖 I build **machine learning** projects: classification, churn prediction, MLOps pipelines
-- 🌐 I also build **full-stack web apps** with React and TypeScript
-- 🌱 Currently learning: **MLOps**, **deployment of ML models**, **advanced web development**
-- 📫 Reach me through the links above, I answer fast
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy,jupyter&perline=5" /><br/>
-<img src="https://skillicons.dev/icons?i=js,ts,react,html,css&perline=5" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux&perline=5" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛡️ [churnguard-ai](https://github.com/mohammedseghiralaa/churnguard-ai)
-End-to-end **customer churn prediction** and **MLOps platform**.
-
-`Python` `Machine Learning` `MLOps`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏋️ [fitness-tracker-ml](https://github.com/mohammedseghiralaa/fitness-tracker-ml)
-Machine learning project for **barbell exercise classification** using sensor data.
-
-`Python` `Machine Learning`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🍕 [fast-pizza](https://github.com/mohammedseghiralaa/fast-pizza)
-Modern, responsive **React** app: browse pizzas, manage a cart, customize and place orders.
-
-`React` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### 🌦️ [Weather](https://github.com/mohammedseghiralaa/Weather)
-Web app with **real-time weather** for any city: temperature, humidity, wind speed.
-
-`JavaScript` `API`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 💼 [MyPortfolio](https://github.com/mohammedseghiralaa/MyPortfolio)
-My personal portfolio showing my **full-stack** work: responsive frontend and backend. [Live version](https://alaa-portfolio-tau.vercel.app/)
-
-`TypeScript` `Full-stack`
-
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammedseghiralaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedseghiralaa&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=mohammedseghiralaa&theme=tokyonight&hide_border=true" />
-
+<div align="center">
+  <img src="images/dashboard.png" alt="ChurnGuard dashboard" width="90%" />
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📌 Table of Contents
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedseghiralaa&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</div>
+- [The Problem](#-the-problem)
+- [Key Results](#-key-results)
+- [How It Works](#-how-it-works)
+- [Dataset](#-dataset)
+- [Model Comparison](#-model-comparison)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [API Example](#-api-example)
+- [Tech Stack](#-tech-stack)
 
 ---
 
-## 🐍 Contribution Snake
+## 🎯 The Problem
+
+Telecom companies lose revenue every time a customer leaves. **ChurnGuard** predicts which customers are at risk, so the company can contact them **before** they go.
+
+> The model is tuned for **high recall**: it is better to flag a few extra customers than to miss one who will leave.
+
+---
+
+## 🏆 Key Results
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+
+| 🎯 Recall | 📈 ROC-AUC | ⚖️ F1-score | 🎚️ Threshold |
+|:---:|:---:|:---:|:---:|
+| **78.1%** | **0.863** | **0.65** | **0.30** |
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%" />
+CatBoost at threshold 0.30 on the test set: **precision 0.556**, **recall 0.781**, **F1 0.65**.
+
+---
+
+## ⚙️ How It Works
+
+```mermaid
+flowchart LR
+    A[(Telco CSV<br/>7,043 customers)] --> B[Preprocessing &<br/>feature engineering]
+    B --> C[4 models compared<br/>+ CV tuning]
+    C --> D{{CatBoost<br/>threshold 0.30}}
+    D --> E[(Saved model<br/>artifacts/)]
+    E --> F[FastAPI<br/>REST API]
+    F --> G[Next.js<br/>dashboard]
+
+    style D fill:#2c5364,stroke:#36BCF7,color:#fff
+    style F fill:#009688,stroke:#fff,color:#fff
+    style G fill:#000,stroke:#fff,color:#fff
+```
+
+1. **Preprocessing and feature engineering** in `src/churnguard/prepare.py`
+2. **Four models compared**: Logistic Regression, Random Forest, CatBoost, XGBoost
+3. **Hyperparameter tuning** with cross-validation in `scripts/tune.py`
+4. **Final model**: CatBoost with a decision threshold of **0.30**
+5. **Serving**: FastAPI backend and a Next.js dashboard
+
+---
+
+## 🗂️ Dataset
+
+**Telco Customer Churn** (IBM sample data, 7,043 customers).
+
+1. Search "Telco Customer Churn" on [Kaggle](https://www.kaggle.com/) and download the CSV.
+2. Place it at `data/WA_Fn-UseC_-Telco-Customer-Churn.csv`.
+
+---
+
+## 📊 Model Comparison
+
+| Model | CV ROC-AUC | Test ROC-AUC |
+|---|:---:|:---:|
+| Logistic Regression | 0.843 | 0.856 |
+| Random Forest | 0.844 | 0.856 |
+| **CatBoost** ✅ | **0.848** | **0.863** |
+| XGBoost | 0.845 | 0.863 |
+
+CatBoost has the best cross-validation score, so it was chosen as the final model.
+
+---
+
+## 🧱 Project Structure
+
+```text
+Telco_churn/
+├── src/churnguard/   # preprocessing, training, prediction, API
+├── scripts/          # tuning and manual checks
+├── tests/            # automated tests
+├── dashboard/        # Next.js front end
+├── design/           # UI design files
+├── artifacts/        # trained models
+├── data/             # dataset (not committed)
+├── app.py            # API entry point (used by Docker)
+├── Dockerfile
+└── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+<details open>
+<summary><b>🐳 With Docker</b></summary>
+
+```bash
+docker build -t churnguard .
+docker run -p 8000:8000 churnguard
+```
+
+</details>
+
+<details>
+<summary><b>🐍 Without Docker</b></summary>
+
+```bash
+pip install -r requirements.txt
+uvicorn app:app --reload
+```
+
+</details>
+
+<details>
+<summary><b>🖥️ Dashboard (Next.js)</b></summary>
+
+```bash
+cd dashboard
+npm install
+npm run dev
+```
+
+</details>
+
+📖 Interactive API docs: **http://127.0.0.1:8000/docs**
+
+---
+
+## 🔮 API Example
+
+Send a customer's data to the API (see `/docs` for the full request schema) and get a prediction back:
+
+```json
+{
+  "prediction": "No Churn",
+  "churn_probability": 0.0432,
+  "churn_risk": "Low"
+}
+```
+
+---
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,sklearn,pandas,numpy,docker,nextjs,ts&perline=8" />
+
+</div>
+
+`Python` · `Pandas` · `Scikit-learn` · `CatBoost` · `XGBoost` · `FastAPI` · `Pydantic` · `Joblib` · `Pytest` · `Docker` · `Next.js` · `TypeScript`
+
+---
+
+## ⚠️ Disclaimer
+
+This is an educational project. Predictions are estimates, not guarantees of customer behavior.
+
+<div align="center">
+
+**Made by [Mohammedseghir Alaeddine](https://github.com/mohammedseghiralaa)** · ⭐ Star the repo if you find it useful
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=110&section=footer" width="100%" />
