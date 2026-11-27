@@ -1,127 +1,124 @@
-# Hi, I'm Mohammed Seghir 👋
+<div align="center">
 
-### AI & Machine Learning Engineer | Software Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Mohammedseghir%20Alaeddine&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Machine%20Learning%20Engineer&descAlignY=58&descSize=20" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Machine+Learning+%26+AI;Building+intelligent+solutions;Turning+data+into+insights;Always+learning+and+building" alt="Animated introduction" />
-</p>
+<a href="https://alaa-portfolio-tau.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Alaeddine;AI+Student+%26+Software+Engineer;I+build+ML+models+and+full-stack+web+apps;From+notebooks+to+production+%E2%80%94+MLOps+curious;Open+to+internships+and+collaborations" alt="Typing SVG" />
+</a>
 
-<p align="center">
-  I build intelligent applications using Machine Learning, AI, and modern web technologies.
-  <br />
-  Passionate about solving real-world problems through data and software engineering.
-</p>
+<br/><br/>
 
-<p align="center">
-  <a href="https://alaa-portfolio-tau.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-58A6FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/mohammedseghiralaa">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-</p>
+<a href="https://alaa-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f2027?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/alaa-eddine-mohammed-seghir-830075318"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:alaamohammedseghir@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=mohammedseghiralaa&label=Profile%20views&color=0e75b6&style=for-the-badge" />
+
+</div>
 
 ---
 
-## 🧠 About Me
+## 👨‍💻 About Me
 
-- 🎓 AI student at École Supérieure d'Informatique.
-- 🤖 Interested in Machine Learning, AI, and predictive modeling.
-- 📊 Experienced in building end-to-end ML projects and working with tabular data.
-- 💻 Building applications with Python, FastAPI, and Next.js.
-- 🌍 Based in Algeria, open to international opportunities and collaboration.
+- 🎓 **AI student** based in **Tlemcen, Algeria**
+- 🤖 I build **machine learning** projects: classification, churn prediction, MLOps pipelines
+- 🌐 I also build **full-stack web apps** with React and TypeScript
+- 🌱 Currently learning: **MLOps**, **deployment of ML models**, **advanced web development**
+- 📫 Reach me through the links above, I answer fast
+
+---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy,jupyter&perline=5" /><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,html,css&perline=5" /><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux&perline=5" />
 
-**Machine Learning & AI**
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**Development & Tools**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### ChurnGuard — Customer Churn Prediction
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An end-to-end Machine Learning project for predicting customer churn, with model evaluation and a FastAPI prediction service.
+### 🛡️ [churnguard-ai](https://github.com/mohammedseghiralaa/churnguard-ai)
+End-to-end **customer churn prediction** and **MLOps platform**.
 
-**Tech:** Python · Scikit-learn · XGBoost · CatBoost · FastAPI
+`Python` `Machine Learning` `MLOps`
 
-[View Repository](https://github.com/mohammedseghiralaa)
+</td>
+<td width="50%" valign="top">
 
-### Underwater Vessel Noise Classification
+### 🏋️ [fitness-tracker-ml](https://github.com/mohammedseghiralaa/fitness-tracker-ml)
+Machine learning project for **barbell exercise classification** using sensor data.
 
-A Machine Learning competition project focused on classifying underwater vessel noise using predictive modeling and model ensembling.
+`Python` `Machine Learning`
 
-**Tech:** Python · Machine Learning · Model Ensembling
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-[View Repository](https://github.com/mohammedseghiralaa/underwater-vessel-noise)
+### 🍕 [fast-pizza](https://github.com/mohammedseghiralaa/fast-pizza)
+Modern, responsive **React** app: browse pizzas, manage a cart, customize and place orders.
 
-### Football Match Prediction
+`React` `JavaScript`
 
-A predictive modeling project using historical football match data and rolling form features to predict match outcomes.
+</td>
+<td width="50%" valign="top">
 
-**Tech:** Python · Pandas · Scikit-learn
+### 🌦️ [Weather](https://github.com/mohammedseghiralaa/Weather)
+Web app with **real-time weather** for any city: temperature, humidity, wind speed.
 
-[View Portfolio](https://alaa-portfolio-tau.vercel.app/)
+`JavaScript` `API`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💼 [MyPortfolio](https://github.com/mohammedseghiralaa/MyPortfolio)
+My personal portfolio showing my **full-stack** work: responsive frontend and backend. [Live version](https://alaa-portfolio-tau.vercel.app/)
+
+`TypeScript` `Full-stack`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohammedseghiralaa&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedseghiralaa&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most used languages" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammedseghiralaa&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mohammedseghiralaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedseghiralaa&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mohammedseghiralaa&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 📫 Let's Connect
+## 📈 Contribution Activity
 
-<p align="center">
-  <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/mohammedseghiralaa">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedseghiralaa&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</div>
 
-<p align="center">
-  <i>Building intelligent solutions, one commit at a time.</i>
-</p>
-## 🐍 Contribution Graph
+---
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-            srcset="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-            srcset="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-snake.svg">
-    <img alt="GitHub contribution snake"
-         src="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-snake.svg">
-  </picture>
-</p>
+## 🐍 Contribution Snake
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/mohammedseghiralaa/mohammedseghiralaa/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" width="100%" />
