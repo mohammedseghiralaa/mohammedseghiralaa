@@ -157,14 +157,6 @@ A **student attendance and absence management system**, built as a team project 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:c084fc&height=3" width="100%" />
 
-## 📈 Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedseghiralaa&bg_color=0d1117&color=c084fc&line=a855f7&point=ffffff&area_color=a855f7&hide_border=true&area=true" width="100%" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:c084fc&height=3" width="100%" />
-
 ## 🐍 Contribution Snake
 
 <div align="center">
