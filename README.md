@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:6d28d9,100:a855f7&height=240&section=header&text=Mohammedseghir%20Alaeddine&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Machine%20Learning%20Engineer&descAlignY=58&descSize=20&descColor=e9d5ff" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:6d28d9,100:a855f7&height=240&section=header&text=Mohammedseghir%20Alaeddine&fontSize=44&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=ML%20Engineer%20%E2%80%A2%20Software%20Developer%20%E2%80%A2%20AI&descAlignY=58&descSize=20&descColor=e9d5ff" width="100%" />
 
 <a href="https://alaa-portfolio-tau.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Alaeddine;AI+Student+%26+Software+Engineer;I+build+ML+models+and+full-stack+apps;From+notebooks+to+production+%E2%80%94+MLOps+curious;Open+to+internships+and+collaborations" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=760&lines=Hi+%F0%9F%91%8B+I'm+Alaeddine;ML+Engineer+%26+Software+Developer;AI+student+at+ESI+Sidi+Bel-Abb%C3%A8s;I+build+web+apps+and+machine+learning+solutions;From+notebooks+to+production" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <a href="https://alaa-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://alaa-portfolio-tau.vercel.app/"><img src="https://img.shields.io/badge/Download%20CV-a855f7?style=for-the-badge&logo=readme&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/alaa-eddine-mohammed-seghir-830075318"><img src="https://img.shields.io/badge/LinkedIn-6d28d9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:alaamohammedseghir@gmail.com"><img src="https://img.shields.io/badge/Email-a855f7?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:alaamohammedseghir@gmail.com"><img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=mohammedseghiralaa&label=Profile%20views&color=7c3aed&labelColor=1a1033&style=for-the-badge" />
 
 </div>
@@ -19,24 +20,26 @@
 
 ## ✨ About Me
 
+I build **modern web applications** and **machine learning solutions** that solve real-world problems. I combine software engineering, intuitive user interfaces and data-driven intelligence to turn ideas into practical, impactful digital products.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🎓 **AI student** based in **Tlemcen, Algeria**
+🎓 **2nd year, second cycle, AI speciality** at **ESI Sidi Bel-Abbès**
 
-🤖 I build **machine learning** projects: classification, churn prediction, MLOps pipelines
+📍 Based in **Tlemcen, Algeria**
 
-🌐 I build **full-stack web and mobile apps** with React, Next.js and React Native
+🤖 ML projects: classification, churn prediction, MLOps pipelines
 
 </td>
 <td width="50%" valign="top">
 
-👥 I work in teams: I co-built **Khdamli**, a mobile app connecting clients with skilled workers in Algeria
+🌐 Web and mobile apps with React, Next.js and React Native
+
+👥 I work in teams: **Khdamli** and **Présencia** were built with classmates
 
 🌱 Currently learning: **MLOps** and **deployment of ML models**
-
-💬 Open to internships, freelance work and collaborations
 
 </td>
 </tr>
@@ -46,17 +49,30 @@
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,sklearn,pandas,numpy,fastapi,docker,jupyter&perline=7&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,django,postgres&perline=7&theme=dark" /><br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,linux,html,css&perline=7&theme=dark" />
-
-</div>
+<table>
+<tr>
+<td width="140"><b>🎨 Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind&theme=dark" /></td>
+</tr>
+<tr>
+<td><b>⚙️ Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,cpp,mysql,mongodb,postgres,sanity&theme=dark" /></td>
+</tr>
+<tr>
+<td><b>🤖 Machine Learning</b></td>
+<td><img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,jupyter&theme=dark" /></td>
+</tr>
+<tr>
+<td><b>🧰 Tools</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,docker,figma,vscode,vercel&theme=dark" /></td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:c084fc&height=3" width="100%" />
 
-## ⭐ Featured Project
+## ⭐ Featured Projects
+
+### 🛡️ [ChurnGuard](https://github.com/mohammedseghiralaa/churnguard-ai): Customer Churn Prediction
 
 <div align="center">
 
@@ -65,8 +81,6 @@
 </a>
 
 </div>
-
-### 🛡️ [ChurnGuard](https://github.com/mohammedseghiralaa/churnguard-ai): Customer Churn Prediction
 
 An end-to-end ML project that predicts whether a telecom customer is likely to leave, with a **FastAPI** backend and a **Next.js** dashboard.
 
@@ -85,66 +99,46 @@ An end-to-end ML project that predicts whether a telecom customer is likely to l
 ![Docker](https://img.shields.io/badge/Docker-7c3aed?style=flat-square&logo=docker&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-6d28d9?style=flat-square&logo=nextdotjs&logoColor=white)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:c084fc&height=3" width="100%" />
-
-## 🚀 More Projects
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 📱 [Khdamli](https://github.com/Khdamli-dev/Khdamli-dev)
-Mobile app connecting **clients with skilled workers** in Algeria. Public and private job requests, ratings, local matching. Built by a team of 6 at ESI SBA.
+A **mobile app connecting clients with skilled workers** in Algeria. Clients post public or private job requests, rate workers and get notifications. Workers browse jobs and respond. Local matching prioritizes jobs in the user's city.
 
-`React Native` `Expo` `Node.js` `PostgreSQL`
+Built by a team of 6 students at ESI-SBA.
 
-</td>
-<td width="50%" valign="top">
-
-### 🏋️ [fitness-tracker-ml](https://github.com/mohammedseghiralaa/fitness-tracker-ml)
-Machine learning project for **barbell exercise classification** using Python.
-
-`Python` `Machine Learning`
+![React Native](https://img.shields.io/badge/React%20Native-7c3aed?style=flat-square&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-6d28d9?style=flat-square&logo=expo&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-7c3aed?style=flat-square&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6d28d9?style=flat-square&logo=postgresql&logoColor=white)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🎓 Présencia
-Student **attendance and absence management** system, built as a team (Frontend Developer).
+A **student attendance and absence management system**, built as a team project during my first year of the second cycle at ESI-SBA.
 
-`Next.js` `Django` `PostgreSQL`
-
-</td>
-<td width="50%" valign="top">
-
-### 🍕 [fast-pizza](https://github.com/mohammedseghiralaa/fast-pizza)
-Responsive **React** app to browse pizzas, manage a cart and place orders.
-
-`React` `JavaScript`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌦️ [Weather](https://github.com/mohammedseghiralaa/Weather)
-Real-time weather app for any city worldwide.
-
-`JavaScript` `API`
-
-</td>
-<td width="50%" valign="top">
-
-### 💼 [MyPortfolio](https://github.com/mohammedseghiralaa/MyPortfolio)
-My personal **full-stack** portfolio. [Live version](https://alaa-portfolio-tau.vercel.app/)
-
-`TypeScript` `Full-stack`
+![Next.js](https://img.shields.io/badge/Next.js-7c3aed?style=flat-square&logo=nextdotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-6d28d9?style=flat-square&logo=django&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7c3aed?style=flat-square&logo=postgresql&logoColor=white)
 
 </td>
 </tr>
 </table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:c084fc&height=3" width="100%" />
+
+## 🧪 More Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [🏋️ fitness-tracker-ml](https://github.com/mohammedseghiralaa/fitness-tracker-ml) | Barbell exercise classification | `Python` `Machine Learning` |
+| [🍕 fast-pizza](https://github.com/mohammedseghiralaa/fast-pizza) | Pizza ordering app with cart and orders | `React` `JavaScript` |
+| [🌦️ Weather](https://github.com/mohammedseghiralaa/Weather) | Real-time weather for any city | `JavaScript` `API` |
+| [💼 MyPortfolio](https://github.com/mohammedseghiralaa/MyPortfolio) | My personal full-stack portfolio, [live here](https://alaa-portfolio-tau.vercel.app/) | `TypeScript` |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6d28d9,100:c084fc&height=3" width="100%" />
 
